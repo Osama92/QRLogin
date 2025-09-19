@@ -813,7 +813,7 @@ export default function AdminScreen() {
 
   return (
     <View style={styles.container}>
-      {/* --- HEADER --- */}
+      
       <View style={styles.header}>
         <Text style={styles.title}>Dashboard</Text>
         <TouchableOpacity onPress={handleLogout} style={styles.logoutButton}>
